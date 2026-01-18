@@ -1,0 +1,61 @@
+# ninja log v6
+27	4438	7904244346806051	counterApp_autogen/timestamp	4b9545e94130f175
+27	4438	7904244346806051	counterApp_autogen/mocs_compilation.cpp	4b9545e94130f175
+27	4438	7904244346806051	C:/Users/win10/Desktop/qt c++/tutorials/counterApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/counterApp_autogen/timestamp	4b9545e94130f175
+27	4438	7904244346806051	C:/Users/win10/Desktop/qt c++/tutorials/counterApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/counterApp_autogen/mocs_compilation.cpp	4b9545e94130f175
+4462	13875	7904244354692871	CMakeFiles/counterApp.dir/counterApp_autogen/mocs_compilation.cpp.obj	834d6e22cd51078a
+4469	13892	7904244354718352	CMakeFiles/counterApp.dir/main.cpp.obj	dc41a0b4ecbf728a
+4476	14213	7904244354844102	CMakeFiles/counterApp.dir/mainwindow.cpp.obj	d24dbb5417572c4e
+14214	15090	7904244452222550	counterApp.exe	9a5d276bb2a9097c
+104	551	7904247543741234	counterApp_autogen/timestamp	4b9545e94130f175
+104	551	7904247543741234	counterApp_autogen/mocs_compilation.cpp	4b9545e94130f175
+104	551	7904247543741234	C:/Users/win10/Desktop/qt c++/tutorials/counterApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/counterApp_autogen/timestamp	4b9545e94130f175
+104	551	7904247543741234	C:/Users/win10/Desktop/qt c++/tutorials/counterApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/counterApp_autogen/mocs_compilation.cpp	4b9545e94130f175
+554	7669	7904247548234032	CMakeFiles/counterApp.dir/mainwindow.cpp.obj	d24dbb5417572c4e
+7669	8087	7904247619383245	counterApp.exe	9a5d276bb2a9097c
+103	526	7904248736621255	counterApp_autogen/timestamp	4b9545e94130f175
+103	526	7904248736621255	counterApp_autogen/mocs_compilation.cpp	4b9545e94130f175
+103	526	7904248736621255	C:/Users/win10/Desktop/qt c++/tutorials/counterApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/counterApp_autogen/timestamp	4b9545e94130f175
+103	526	7904248736621255	C:/Users/win10/Desktop/qt c++/tutorials/counterApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/counterApp_autogen/mocs_compilation.cpp	4b9545e94130f175
+529	7464	7904248740910835	CMakeFiles/counterApp.dir/mainwindow.cpp.obj	d24dbb5417572c4e
+7465	7915	7904248810269649	counterApp.exe	9a5d276bb2a9097c
+109	555	7904249433638986	counterApp_autogen/timestamp	4b9545e94130f175
+109	555	7904249433638986	counterApp_autogen/mocs_compilation.cpp	4b9545e94130f175
+109	555	7904249433638986	C:/Users/win10/Desktop/qt c++/tutorials/counterApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/counterApp_autogen/timestamp	4b9545e94130f175
+109	555	7904249433638986	C:/Users/win10/Desktop/qt c++/tutorials/counterApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/counterApp_autogen/mocs_compilation.cpp	4b9545e94130f175
+558	8031	7904249438158985	CMakeFiles/counterApp.dir/mainwindow.cpp.obj	d24dbb5417572c4e
+8031	8532	7904249512880047	counterApp.exe	9a5d276bb2a9097c
+33	529	7904267617470021	counterApp_autogen/timestamp	4b9545e94130f175
+33	529	7904267617470021	counterApp_autogen/mocs_compilation.cpp	4b9545e94130f175
+33	529	7904267617470021	C:/Users/win10/Desktop/qt c++/tutorials/counterApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/counterApp_autogen/timestamp	4b9545e94130f175
+33	529	7904267617470021	C:/Users/win10/Desktop/qt c++/tutorials/counterApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/counterApp_autogen/mocs_compilation.cpp	4b9545e94130f175
+532	5739	7904267622599306	CMakeFiles/counterApp.dir/mainwindow.cpp.obj	d24dbb5417572c4e
+5739	6201	7904267674672264	counterApp.exe	9a5d276bb2a9097c
+117	2137	7904272500623703	counterApp_autogen/timestamp	4b9545e94130f175
+117	2137	7904272500623703	counterApp_autogen/mocs_compilation.cpp	4b9545e94130f175
+117	2137	7904272500623703	C:/Users/win10/Desktop/qt c++/tutorials/counterApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/counterApp_autogen/timestamp	4b9545e94130f175
+117	2137	7904272500623703	C:/Users/win10/Desktop/qt c++/tutorials/counterApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/counterApp_autogen/mocs_compilation.cpp	4b9545e94130f175
+2141	10329	7904272502875833	CMakeFiles/counterApp.dir/counterApp_autogen/mocs_compilation.cpp.obj	834d6e22cd51078a
+2149	10334	7904272502965846	CMakeFiles/counterApp.dir/main.cpp.obj	dc41a0b4ecbf728a
+2156	10816	7904272503028302	CMakeFiles/counterApp.dir/mainwindow.cpp.obj	d24dbb5417572c4e
+10816	11566	7904272589635171	counterApp.exe	9a5d276bb2a9097c
+103	552	7904273034266601	counterApp_autogen/timestamp	4b9545e94130f175
+103	552	7904273034266601	counterApp_autogen/mocs_compilation.cpp	4b9545e94130f175
+103	552	7904273034266601	C:/Users/win10/Desktop/qt c++/tutorials/counterApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/counterApp_autogen/timestamp	4b9545e94130f175
+103	552	7904273034266601	C:/Users/win10/Desktop/qt c++/tutorials/counterApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/counterApp_autogen/mocs_compilation.cpp	4b9545e94130f175
+556	8399	7904273038855236	CMakeFiles/counterApp.dir/mainwindow.cpp.obj	d24dbb5417572c4e
+8400	8893	7904273117301201	counterApp.exe	9a5d276bb2a9097c
+216	2623	7904273898753142	counterApp_autogen/timestamp	4b9545e94130f175
+216	2623	7904273898753142	counterApp_autogen/mocs_compilation.cpp	4b9545e94130f175
+216	2623	7904273898753142	C:/Users/win10/Desktop/qt c++/tutorials/counterApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/counterApp_autogen/timestamp	4b9545e94130f175
+216	2623	7904273898753142	C:/Users/win10/Desktop/qt c++/tutorials/counterApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/counterApp_autogen/mocs_compilation.cpp	4b9545e94130f175
+2627	11151	7904273901923148	CMakeFiles/counterApp.dir/counterApp_autogen/mocs_compilation.cpp.obj	834d6e22cd51078a
+2634	11245	7904273902022795	CMakeFiles/counterApp.dir/main.cpp.obj	dc41a0b4ecbf728a
+2641	11866	7904273902098023	CMakeFiles/counterApp.dir/mainwindow.cpp.obj	d24dbb5417572c4e
+11866	12631	7904273994342387	counterApp.exe	9a5d276bb2a9097c
+103	591	7904274079557512	counterApp_autogen/timestamp	4b9545e94130f175
+103	591	7904274079557512	counterApp_autogen/mocs_compilation.cpp	4b9545e94130f175
+103	591	7904274079557512	C:/Users/win10/Desktop/qt c++/tutorials/counterApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/counterApp_autogen/timestamp	4b9545e94130f175
+103	591	7904274079557512	C:/Users/win10/Desktop/qt c++/tutorials/counterApp/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/counterApp_autogen/mocs_compilation.cpp	4b9545e94130f175
+594	5697	7904274084475294	CMakeFiles/counterApp.dir/mainwindow.cpp.obj	d24dbb5417572c4e
+5697	6060	7904274135505402	counterApp.exe	9a5d276bb2a9097c
